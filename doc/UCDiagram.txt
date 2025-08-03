@@ -1,0 +1,9 @@
+Tâches :
+
+Charger un fichier CSV
+Construire le modèle / Classifier
+Visualiser les données sous forme de nuage de points (Deux attributs à choisir) avec couleurs
+Visionner un point précis du nuage (et ses attributs)
+Algorithme kNN avec k définissable
+Calcul et affichage de la robustesse (Optionnellement au passage de la souris)
+Entrée manuelle de nouveaux points

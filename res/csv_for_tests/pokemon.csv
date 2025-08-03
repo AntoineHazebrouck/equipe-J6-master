@@ -1,0 +1,4 @@
+name,attack,base_egg_steps,capture_rate,defense,experience_growth,hp,sp_attack,sp_defense,type1,type2,speed,is_legendary
+---,---,10,100,---,1000,---,---,---,---,---,10000,0
+---,---,50,500,---,5000,---,---,---,---,---,50000,0
+---,---,25,250,---,2500,---,---,---,---,---,25000,0

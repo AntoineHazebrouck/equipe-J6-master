@@ -1,0 +1,4 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,SibSp,Parch,Ticket,Fare,Cabin,Embarked
+---,0,10,---,Male,10,100,1000,---,10000,---,C
+---,0,60,---,Male,60,600,6000,---,60000,---,D
+---,0,35,---,Female,35,350,3500,---,35000,---,C
